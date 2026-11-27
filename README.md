@@ -1,6 +1,6 @@
 # Hi, I'm Talha
 
-📍 **San Francisco** | 🤖 **Generalist Engineer** | 🚀 **I also run a non-profit @ Combucha**
+📍 **San Francisco** | ✨ **Generalist Engineer** | ✨ **I also run a non-profit @ Combucha**
 
 Now at **Lemma (YC F25)**, building production monitoring for AI agents. Previously Chewy, AWS, and Autodesk.
 
