@@ -13,14 +13,14 @@ Now at **Lemma (YC F25)**, building production monitoring for AI agents. Previou
 
 ## Start here
 
-- **[Combucha](https://combucha.app)** - an iMessage agent that finds career opportunities for you
-- **Amadeus** - a personal context graph whose memory design draws on cognitive science
-- **[QuestionBench](https://talhachowdhury.com/posts/questionbench/)** - do AI agents know what to ask?
+- **[Combucha](https://combucha.app)** : an iMessage agent that finds career opportunities for you
+- **Amadeus** : a personal context graph whose memory design draws on cognitive science
+- **[QuestionBench](https://talhachowdhury.com/posts/questionbench/)** : do AI agents know what to ask?
 
 ## Also built
 
 - **[Flowsurf](https://flowsurf.ai/)** : an infinite canvas for thinking with your documents
-- **LingBot-VA distillation** - a robotics world model
+- **LingBot-VA distillation** : a robotics world model
 
 ## Connect
 
