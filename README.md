@@ -19,7 +19,7 @@ Now at **Lemma (YC F25)**, building production monitoring for AI agents. Previou
 
 ## Also built
 
-- **Flowsurf** - an infinite canvas for thinking with your documents
+- **[Flowsurf](https://flowsurf.ai/)** : an infinite canvas for thinking with your documents
 - **LingBot-VA distillation** - a robotics world model
 
 ## Connect
