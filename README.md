@@ -15,7 +15,7 @@ Now at **Lemma (YC F25)**, building production monitoring for AI agents. Previou
 
 - **[Combucha](https://combucha.app)** : an iMessage agent that finds career opportunities for you
 - **Amadeus** : a personal context graph whose memory design draws on cognitive science
-- **[QuestionBench](https://talhachowdhury.com/posts/questionbench/)** : do AI agents know what to ask?
+- **[QuestionBench](https://talhachowdhury.com/posts/questionbench/)** : a benchmark targetted for personal assistants with Active Interrogative Learning (AIL)
 
 ## Also built
 
